@@ -32,31 +32,31 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-16 by Monetary Authority of Singapore — 21 rates. Updated 2026-12-16.</summary>
+<summary>Table as text: published 2026-12-17 by Monetary Authority of Singapore — 21 rates. Updated 2026-12-17.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | SGD | reference | 0.3543 |
-| AUD | SGD | reference | 0.8364 |
-| CAD | SGD | reference | 0.9011 |
-| CHF | SGD | reference | 1.4955 |
-| CNY | SGD | reference | 0.1939 |
-| EUR | SGD | reference | 1.3979 |
-| GBP | SGD | reference | 1.6685 |
-| HKD | SGD | reference | 0.1661 |
-| IDR | SGD | reference | 0.00007066 |
-| INR | SGD | reference | 0.014136 |
-| JPY | SGD | reference | 0.008036 |
-| KRW | SGD | reference | 0.000963 |
-| MYR | SGD | reference | 0.3114 |
-| NZD | SGD | reference | 0.6962 |
-| PHP | SGD | reference | 0.020326 |
-| QAR | SGD | reference | 0.3572 |
-| SAR | SGD | reference | 0.3468 |
-| THB | SGD | reference | 0.038269 |
-| TWD | SGD | reference | 0.039293 |
-| USD | SGD | reference | 1.3014 |
-| VND | SGD | reference | 0.00004996 |
+| AED | SGD | reference | 0.355 |
+| AUD | SGD | reference | 0.8355 |
+| CAD | SGD | reference | 0.9015 |
+| CHF | SGD | reference | 1.4945 |
+| CNY | SGD | reference | 0.1942 |
+| EUR | SGD | reference | 1.3925 |
+| GBP | SGD | reference | 1.6651 |
+| HKD | SGD | reference | 0.1664 |
+| IDR | SGD | reference | 0.00007069 |
+| INR | SGD | reference | 0.014122 |
+| JPY | SGD | reference | 0.008041 |
+| KRW | SGD | reference | 0.000966 |
+| MYR | SGD | reference | 0.3113 |
+| NZD | SGD | reference | 0.6943 |
+| PHP | SGD | reference | 0.020324 |
+| QAR | SGD | reference | 0.3576 |
+| SAR | SGD | reference | 0.3475 |
+| THB | SGD | reference | 0.038343 |
+| TWD | SGD | reference | 0.03942 |
+| USD | SGD | reference | 1.3039 |
+| VND | SGD | reference | 0.00004991 |
 
 </details>
 
